@@ -1,1 +1,13 @@
-/venv
+/.venv
+/output/*.csv
+
+__pycache__/
+*.pyc
+
+.env
+
+.DS_Store
+.vscode/
+.idea/
+
+!output/.gitkeep
