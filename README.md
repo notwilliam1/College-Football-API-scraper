@@ -2,9 +2,7 @@
 
 ## Project Overview
 
-This Python-based ETL (Extract, Transform, Load) pipeline is designed to collect real-time NCAA FBS standings and statistics from a public API, process the raw JSON data, and transform it into a clean, normalized CSV format. This processed data serves as the foundation for downstream applications, most notably the [fbs-standings-springboot-application]([link-to-your-fbs-standings-springboot-repo](https://github.com/notwilliam1/fbs-standings-springboot-application)) – a backend service that exposes these standings via a RESTful API.
-
-The pipeline ensures that the consuming application always has access to up-to-date and consistently formatted football data.
+This Python-based ETL pipeline is made to collect real time NCAA FBS standings and statistics from a public API, process the raw JSON data, and transform it into a clean CSV format. This processed data is used as the foundation for downstream applications, such as my project here --> [fbs-standings-springboot-application]([link-to-your-fbs-standings-springboot-repo](https://github.com/notwilliam1/fbs-standings-springboot-application)) a backend service that shows these standings via a RESTful API.
 
 ## Features
 
