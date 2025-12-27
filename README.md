@@ -71,7 +71,7 @@ The pipeline ensures that the consuming application always has access to up-to-d
 
 ### Usage
 
-To execute the pipeline and generate the data output:
+To start the program and generate the data output:
 
 ```bash
 python main.py
